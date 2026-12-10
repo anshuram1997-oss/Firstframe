@@ -1,4 +1,8 @@
+
 import { Locator,Page } from "@playwright/test";
+
+
+
 
 class git{
   page:Page
@@ -7,6 +11,7 @@ class git{
   constructor(page:Page){
     this.page=page
     this.logo=page.getByAltText("client brand banner")
+
 
 
   }
