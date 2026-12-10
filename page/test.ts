@@ -1,5 +1,5 @@
 
-import { Locator,Page } from "@playwright/test";
+import { expect,Locator,Page } from "@playwright/test";
 
 
 
@@ -12,8 +12,10 @@ class git{
     this.page=page
     this.logo=page.getByAltText("client brand banner")
 
+  }
 
-
+  async verifylogo(){
+    await expect(this.logo).toBeVisible()
   }
 
 }
